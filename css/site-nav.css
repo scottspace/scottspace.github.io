@@ -48,6 +48,7 @@
   border: 0;
 }
 .site-nav .links a{
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
   font-size: 0.82rem;
   font-weight: 500;
   color: #888;
